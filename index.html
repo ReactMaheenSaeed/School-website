@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenfield School</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <!-- We’ll paste the NAVBAR and other sections here later -->
+<!-- ===== NAVBAR SECTION ===== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+      <span class="badge rounded-pill bg-primary me-2">GF</span>
+      Greenfield School
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faculty">Faculty</a></li>
+        <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+        <li class="nav-item"><a class="nav-link" href="#subjects">Subjects</a></li>
+        <li class="nav-item"><a class="nav-link btn btn-outline-primary ms-lg-3 px-3 py-1" href="#apply">Apply Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO SECTION (Background Image Style) ===== -->
+<header id="home" class="hero-section d-flex align-items-center text-center text-light">
+  <div class="container">
+    <h1 class="display-5 fw-bold mb-3">Where Curiosity Meets Excellence</h1>
+    <p class="lead mb-4">Empowering students to grow academically and personally through a nurturing learning environment.</p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="#admission" class="btn btn-primary btn-lg px-4">Apply Now</a>
+      <a href="#vision" class="btn btn-outline-light btn-lg px-4">Our Vision</a>
+    </div>
+  </div>
+</header>
+
+
+<!-- ===== ADMISSION SECTION WITH BACKGROUND IMAGE ===== -->
+<section id="admission" class="py-5 text-dark position-relative">
+  <div class="overlay"></div> <!-- This creates a dark transparent layer -->
+  <div class="container position-relative">
+    <strong>
+    <h2 class="text-center fw-bold mb-5 text-primary"><i class="bi bi-journal-text me-2"></i>ADMISSION FORM</h2>
+    </strong>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form id="admissionForm" class="p-4 rounded-4 shadow-sm bg-light bg-opacity-75 needs-validation" novalidate>
+          <!-- form content stays same -->
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+            <div class="invalid-feedback">Please enter your full name.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Date of Birth</label>
+            <input type="date" class="form-control" id="dob" required>
+            <div class="invalid-feedback">Please select your date of birth.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="e.g. maheen@gmail.com" required>
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Phone Number</label>
+            <input type="tel" class="form-control" id="phone" placeholder="+92 300 1234567" required pattern="[0-9+ -]{7,}">
+            <div class="invalid-feedback">Please enter a valid contact number.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Grade Applying For</label>
+            <select class="form-select" id="grade" required>
+              <option value="">Select Grade</option>
+              <option>Nursery</option>
+              <option>Kindergarten</option>
+              <option>Grade 1</option>
+              <option>Grade 2</option>
+              <option>Grade 3</option>
+              <option>Grade 4</option>
+              <option>Grade 5</option>
+            </select>
+            <div class="invalid-feedback">Please select a grade.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Address</label>
+            <textarea class="form-control" id="address" rows="2" placeholder="Enter your address" required></textarea>
+            <div class="invalid-feedback">Please enter your address.</div>
+          </div>
+
+          <div class="text-center mt-4">
+            <button type="submit" class="btn btn-primary px-5 py-2 fw-semibold shadow-sm">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== FACULTY SECTION ===== -->
+<section id="faculty" class="py-5">
+  <div class="container">
+<h2 class="text-center fw-bold text-primary mb-5">
+  <i class="bi bi-people-fill me-2"></i>Our Faculty
+</h2>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+      <!-- Teacher 1 -->
+      <div class="col">
+        <div class="card faculty-card h-100 text-center shadow-sm border-0">
+          <img src="images/teacher1.jpg" class="card-img-top" alt="Teacher 1">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Ms. Aisha Khan</h5>
+            <p class="text-muted mb-1">Mathematics Teacher</p>
+            <p class="card-text small">Dedicated to making math simple and fun through interactive lessons and real-life examples.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 2 -->
+      <div class="col">
+        <div class="card faculty-card h-100 text-center shadow-sm border-0">
+          <img src="images/teacher2.jpg" class="card-img-top" alt="Teacher 2">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Ms. Sara Ahmed</h5>
+            <p class="text-muted mb-1">English Teacher</p>
+            <p class="card-text small">Passionate about developing communication skills through reading, writing, and creative projects.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 3 -->
+      <div class="col">
+        <div class="card faculty-card h-100 text-center shadow-sm border-0">
+          <img src="images/teacher3.jpg" class="card-img-top" alt="Teacher 3">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Mr. Ali Raza</h5>
+            <p class="text-muted mb-1">Science Teacher</p>
+            <p class="card-text small">Encourages curiosity and experiments to make science exciting and easy to understand.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 4 -->
+      <div class="col">
+        <div class="card faculty-card h-100 text-center shadow-sm border-0">
+          <img src="images/teacher4.jpg" class="card-img-top" alt="Teacher 4">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Mr. Hassan Malik</h5>
+            <p class="text-muted mb-1">Computer Science Teacher</p>
+            <p class="card-text small">Loves teaching coding, problem solving, and creative digital skills for the future generation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 5 -->
+      <div class="col">
+        <div class="card faculty-card h-100 text-center shadow-sm border-0">
+          <img src="images/teacher5.jpg" class="card-img-top" alt="Teacher 5">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Ms. Fatima Noor</h5>
+            <p class="text-muted mb-1">Art Teacher</p>
+            <p class="card-text small">Encourages creativity through painting, crafts, and imagination-driven learning experiences.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 6 -->
+      <div class="col">
+        <div class="card faculty-card h-100 text-center shadow-sm border-0">
+          <img src="images/teacher6.jpg" class="card-img-top" alt="Teacher 6">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Ms. Shahista Malik</h5>
+            <p class="text-muted mb-1">Physical Education Teacher</p>
+            <p class="card-text small">Promotes teamwork and healthy living through engaging sports and physical activities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VISION SECTION ===== -->
+<section id="vision" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-primary mb-4"><i class="bi bi-lightbulb-fill me-2"></i>Our Vision</h2>
+    <div class="card border-0 shadow-sm p-4 mx-auto" style="max-width: 850px;">
+      <p class="lead mb-0 text-secondary">
+        <strong>
+        Greenfield School aims to provide a nurturing environment where students are encouraged 
+        to explore their potential, think critically, and become compassionate leaders. 
+        We strive to create a learning culture that promotes curiosity, integrity, and lifelong learning.
+        </strong>
+    </p>
+    </div>
+  </div>
+</section>
+<section id="faculty" class="py-5 fade-in"> ... </section>
+
+<!-- ===== SUBJECTS SECTION ===== -->
+<section id="subjects" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold text-primary mb-5"><i class="bi bi-book-half me-2"></i>Subjects We Offer</h2>
+    <div class="table-responsive shadow-sm rounded-4">
+      <table class="table table-hover align-middle mb-0">
+        <thead class="table-primary text-center">
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Subject</th>
+            <th scope="col">Grade Levels</th>
+            <th scope="col">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1</th>
+            <td>Mathematics</td>
+            <td>Grade 1 - 10</td>
+            <td>Focuses on developing logical thinking, numeracy, and problem-solving skills.</td>
+          </tr>
+          <tr>
+            <th scope="row">2</th>
+            <td>Science</td>
+            <td>Grade 1 - 10</td>
+            <td>Encourages exploration and curiosity through experiments and observation.</td>
+          </tr>
+          <tr>
+            <th scope="row">3</th>
+            <td>English</td>
+            <td>All Grades</td>
+            <td>Improves reading, writing, and communication skills through creative learning.</td>
+          </tr>
+          <tr>
+            <th scope="row">4</th>
+            <td>Computer Science</td>
+            <td>Grade 3 - 10</td>
+            <td>Introduces technology, programming, and digital literacy for modern learning.</td>
+          </tr>
+          <tr>
+            <th scope="row">5</th>
+            <td>Social Studies</td>
+            <td>Grade 1 - 10</td>
+            <td>Teaches history, geography, and cultural understanding to build global awareness.</td>
+          </tr>
+          <tr>
+            <th scope="row">6</th>
+            <td>Art</td>
+            <td>All Grades</td>
+            <td>Promotes creativity and self-expression through colors, crafts, and design.</td>
+          </tr>
+          <tr>
+            <th scope="row">7</th>
+            <td>Physical Education</td>
+            <td>All Grades</td>
+            <td>Encourages fitness, teamwork, and healthy living through games and activities.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER SECTION ===== -->
+<footer class="footer py-5 text-light mt-5">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- School Info -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="fw-bold mb-3 text-uppercase">Greenfield School</h4>
+        <p class="small mb-3">
+          Building bright futures through quality education and moral values.
+        </p>
+        <p class="small mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Lahore, Pakistan</p>
+        <p class="small mb-1"><i class="bi bi-envelope-fill me-2"></i>info@greenfield.edu.pk</p>
+        <p class="small"><i class="bi bi-telephone-fill me-2"></i>+92 300 1234567</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4 col-md-6">
+        <h5 class="fw-bold mb-3">Quick Links</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#admission" class="footer-link">Admission</a></li>
+          <li><a href="#faculty" class="footer-link">Faculty</a></li>
+          <li><a href="#vision" class="footer-link">Vision</a></li>
+          <li><a href="#subjects" class="footer-link">Subjects</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-lg-4 col-md-12 text-center text-lg-start">
+        <h5 class="fw-bold mb-3">Follow Us</h5>
+        <div class="d-flex gap-3 justify-content-lg-start justify-content-center">
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-4 text-secondary">
+
+    <div class="text-center small text-secondary">
+      © 2025 Greenfield School. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS and your script.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

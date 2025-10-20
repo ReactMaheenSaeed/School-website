@@ -1,0 +1,302 @@
+/* ===== Navbar Styling ===== */
+:root {
+  --accent: #0d6efd;
+  --nav-text: #1a1a1a;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: #f8f9fc;
+  color: var(--nav-text);
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  backdrop-filter: blur(6px);
+  background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.nav-link {
+  color: var(--nav-text);
+  margin: 0 6px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent);
+}
+
+.btn-outline-primary {
+  border-radius: 50px;
+  border-width: 2px;
+  font-weight: 600;
+}
+
+/* ===== HERO SECTION (Background Image) ===== */
+.hero-section {
+  background: url("images/hero.jpg") center center/cover no-repeat;
+  min-height: 90vh; /* adjust height as you like */
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+/* Add a dark overlay to make text visible */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55); /* overlay darkness */
+  z-index: 1;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2; /* place content above overlay */
+}
+
+.hero-section h1 {
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section p {
+  color: #e2e2e2;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.hero-section .btn {
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.hero-section .btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== Admission Section with Background Image ===== */
+#admission {
+  background: url("images/admission-bg.jpg.webp") center center/cover no-repeat;
+  position: relative;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Dark overlay for better text visibility */
+#admission .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* adjust darkness */
+  z-index: 1;
+}
+
+/* Bring the content above overlay */
+#admission .container {
+  position: relative;
+  z-index: 2;
+}
+
+#admission h2 {
+  color: #130b0b;
+  letter-spacing: 1px;
+}
+
+#admission form {
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+  backdrop-filter: blur(8px); /* soft glass effect */
+}
+
+#admission form:hover {
+  transform: translateY(-5px);
+}
+
+#admission label {
+  color: #222;
+}
+
+
+/* ===== Faculty Section Styling ===== */
+#faculty {
+  background: linear-gradient(180deg, #f4f4f4 0%, #ffffff 100%);
+}
+
+#faculty h2 {
+  letter-spacing: 0.5px;
+}
+
+.faculty-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.faculty-card img {
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.faculty-card:hover img {
+  transform: scale(1.05);
+}
+
+.faculty-card .card-body {
+  padding: 1.5rem;
+}
+
+.faculty-card h5 {
+  color: #0d6efd;
+}
+
+.faculty-card p {
+  color: #555;
+}
+
+
+
+/* ===== Vision Section Styling ===== */
+#vision {
+  background: linear-gradient(180deg, #0a4472 0%, #6f5858 100%);
+}
+
+#vision h2 {
+  letter-spacing: 1px;
+}
+
+#vision .card {
+  border-radius: 20px;
+  background-color: #e5e2ea;
+  transition: 0.3s ease;
+}
+
+#vision .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(238, 238, 238, 0.07);
+}
+
+#vision p {
+  font-size: 1.20rem;
+  line-height: 1.7;
+}
+/* ===== Subjects Section Styling ===== */
+#subjects {
+  background: linear-gradient(180deg, #f7faff 0%, #ffffff 100%);
+}
+
+#subjects h2 {
+  letter-spacing: 0.5px;
+}
+
+#subjects table {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+#subjects th, 
+#subjects td {
+  vertical-align: middle;
+  font-size: 1rem;
+}
+
+#subjects tbody tr:hover {
+  background-color: #f2f7ff;
+  transition: background 0.3s ease;
+}
+
+#subjects thead {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+#subjects td:nth-child(2) {
+  color: #0d6efd;
+  font-weight: 500;
+}
+/* ===== Footer Styling ===== */
+.footer {
+  background: linear-gradient(135deg, #0d6efd, #003c99);
+  color: #f8f9fa;
+}
+
+.footer h4, .footer h5 {
+  letter-spacing: 1px;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.footer .footer-link {
+  color: #e2e6ea;
+  display: inline-block;
+  margin-bottom: 6px;
+  transition: 0.3s ease;
+}
+
+.footer .footer-link:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.social-icon {
+  font-size: 1.4rem;
+  color: #e2e6ea;
+  transition: 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #ffffff;
+  transform: scale(1.2);
+}
+
+.footer hr {
+  opacity: 0.2;
+}
+/* === Section dividers === */
+section {
+  position: relative;
+}
+
+section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: url("https://www.svgrepo.com/show/505847/wave-top.svg") no-repeat bottom;
+  background-size: cover;
+  opacity: 0.05;
+}
+/* === Scroll Animation === */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
